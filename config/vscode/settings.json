@@ -1,0 +1,8 @@
+{
+    "files.autoSave": "afterDelay",
+    "editor.renderWhitespace": "trailing",
+    "editor.experimentalWhitespaceRendering": "font",
+    "workbench.colorCustomizations": {
+       "editorWhitespace.foreground": "#ffff"
+    }
+}

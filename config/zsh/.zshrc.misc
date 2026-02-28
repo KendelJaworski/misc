@@ -1,0 +1,10 @@
+ZSH_THEME="robbyrussell"
+
+plugins=(
+     git
+     kubectl
+     zsh-autosuggestions
+     kube-ps1
+ )
+
+eval "$(direnv hook zsh)"

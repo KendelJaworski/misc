@@ -1,0 +1,12 @@
+# Editor
+.vscode
+
+# Logs
+*.log
+
+# OS
+.DS_Store*
+
+# Temp
+*.swp
+*.swo

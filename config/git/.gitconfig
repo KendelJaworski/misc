@@ -1,0 +1,7 @@
+# This is Git's per-user configuration file.
+[user]
+	email = user@example.com
+	name = kendel jaworski
+    username = kendeljaworski
+[alias]
+    

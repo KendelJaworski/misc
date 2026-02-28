@@ -1,0 +1,22 @@
+
+function admin {
+   ARG=$1
+   case "$ARG" in
+   enable) gcloud config set account $ADMIN_ACCOUNT
+       ;;
+   disable) gcloud config set account $REG_ACCOUNT
+           ;;
+   *)      echo "Use: admin [enable|disable]"
+           echo "enable: Turn on privileged account"
+           echo "disable: Return to non-admin user"
+           ;;
+   esac
+ }
+
+ function b64e {
+   /bin/echo -n $1 | base64
+ }
+
+ function b64d {
+   /bin/echo -n $1 | base64 -d
+ }
