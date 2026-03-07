@@ -1,1 +1,2 @@
 alias k8='kubectl'
+alias k8e='kubectl get events --sort-by=".lastTimestamp"'
